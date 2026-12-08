@@ -1,0 +1,23 @@
+/* PeopleFlow identity: evergreen, mint, soft fog, rounded geometric sans. */
+@theme {
+    --font-sans: 'Figtree', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Sora', ui-sans-serif, system-ui, sans-serif;
+
+    --color-paper: #f2f5f3;
+    --color-surface: #ffffff;
+    --color-ink: #10231e;
+    --color-muted: #5d6f69;
+    --color-line: #dce5e1;
+    --color-brand: #12473d;
+    --color-brand-ink: #ffffff;
+    --color-accent: #8fe0bd;
+    --color-mint: #dff5eb;
+    --color-side: #0e3a32;
+    --color-side-ink: #e4f3ec;
+    --color-ok: #1f7a55;
+    --color-warn: #a8620b;
+    --color-danger: #b8382d;
+
+    --radius-ui: 12px;
+    --radius-panel: 20px;
+}
